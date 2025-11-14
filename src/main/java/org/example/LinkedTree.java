@@ -33,4 +33,14 @@ public class LinkedTree {
             preorderPrintTree(root.right);
         }
     }
+
+    private static void postorderPrintTree(Node root){
+        if (root.left != null){
+            postorderPrintTree(root.left);
+        }
+        if (root.right != null){
+            postorderPrintTree(root.right);
+        }
+        System.out.print(root.key + " -> ");
+    }
 }
