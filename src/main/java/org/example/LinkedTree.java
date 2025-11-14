@@ -15,6 +15,15 @@ public class LinkedTree {
         }
     }
 
+    private Node root;
+
+    public void preorderPrint(){
+        if (this.root != null){
+            preorderPrintTree(root);
+        }
+        System.out.println();
+    }
+
     private static void preorderPrintTree(Node root){
         System.out.print(root.key + " -> ");
         if (root.left != null){
