@@ -31,23 +31,34 @@ public class LinkedTree {
         System.out.println();
     }
 
-    private static void preorderPrintTree(Node root){
-        System.out.print(root.key + " -> ");
-        if (root.left != null){
-            preorderPrintTree(root.left);
+    private static void preorderPrintTree(Node node){
+        System.out.print(node.key + " -> ");
+        if (node.left != null){
+            preorderPrintTree(node.left);
         }
-        if (root.right != null){
-            preorderPrintTree(root.right);
+        if (node.right != null){
+            preorderPrintTree(node.right);
         }
     }
 
-    private static void postorderPrintTree(Node root){
-        if (root.left != null){
-            postorderPrintTree(root.left);
+    private static void postorderPrintTree(Node node){
+        if (node.left != null){
+            postorderPrintTree(node.left);
         }
-        if (root.right != null){
-            postorderPrintTree(root.right);
+        if (node.right != null){
+            postorderPrintTree(node.right);
         }
-        System.out.print(root.key + " -> ");
+        System.out.print(node.key + " -> ");
+    }
+
+    private static void inorderPrintTree(Node node){
+        if (node.left != null){
+            System.out.print(node.key + " -> ");
+        }
+        System.out.print(node.key + " -> ");
+
+        if (node.right != null){
+            System.out.print(node.key + " -> ");
+        }
     }
 }
