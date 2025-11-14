@@ -31,6 +31,13 @@ public class LinkedTree {
         System.out.println();
     }
 
+    public  void inorderPrint(){
+        if (root != null){
+            inorderPrintTree(root);
+        }
+        System.out.println();
+    }
+
     private static void preorderPrintTree(Node node){
         System.out.print(node.key + " -> ");
         if (node.left != null){
