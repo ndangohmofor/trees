@@ -3,7 +3,7 @@ package org.example;
 public class LinkedTree {
     class Node {
         private int key;
-        private LList data;
+        private LList<Integer> data;
         private Node left;
         private Node right;
 
@@ -12,6 +12,16 @@ public class LinkedTree {
             this.key = key;
             this.left = left;
             this.right = right;
+        }
+    }
+
+    private static void preorderPrintTree(Node root){
+        System.out.print(root.key + " -> ");
+        if (root.left != null){
+            preorderPrintTree(root.left);
+        }
+        if (root.right != null){
+            preorderPrintTree(root.right);
         }
     }
 }
